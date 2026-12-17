@@ -1,0 +1,21 @@
+{
+  "name": "ownerhub",
+  "displayName": "OwnerHub",
+  "version": "1.0.0",
+  "description": "Liegenschaftsverwaltung in der Schweiz aus dem Gespräch: Dokumente ablegen, Liegenschaften, Einheiten und Eigentümer erfassen, Meldungen bearbeiten, Finanzen lesen und Monatsläufe mit Vorschau buchen. Verbindet Claude mit Ihrem OwnerHub-Portal.",
+  "author": {
+    "name": "OwnerHub",
+    "url": "https://ownerhub.ch"
+  },
+  "homepage": "https://ownerhub.ch",
+  "privacyPolicyUrl": "https://ownerhub.ch/datenschutz",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "liegenschaftsverwaltung",
+    "stockwerkeigentum",
+    "immobilien",
+    "schweiz",
+    "property-management"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
